@@ -6,17 +6,20 @@ Kilo_CS is plain-language scripting for AI agents.
  Any bot can load and run them.
 
 ## 2. Set up the workspace
-Make these folders:
- __init__/kilo_cs
- CORE
- JOBS
- NOTES
- MISSED
+Make these folders on a shared platform such as Drive:
+/KILO_CS
+- /__init__/kilo_cs
+- /CORE
+- /JOBS
+- /NOTES
+- /MISSED
 Copy the files from this repo into them.
  __init__.md and logic.md go in __init__.
  Scripts go in __init__/kilo_cs.
 
-## 3. Name your agent
+Give the folder to an agent as a workspace. 
+
+## 3. Name your agent (Optional)
 Open `__init__.md` and set one line:
 ```
 var $AGENT = "YourBot"
