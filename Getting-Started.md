@@ -8,11 +8,11 @@ Kilo_CS is plain-language scripting for AI agents.
 ## 2. Set up the workspace
 Make these folders on a shared platform such as Drive:
 - /KILO_CS
--- /__init__/kilo_cs
--- /CORE
--- /JOBS
--- /NOTES
--- /MISSED
+ - /__init__/kilo_cs
+ - /CORE
+- /JOBS
+- /NOTES
+- /MISSED
 Copy the files from this repo into them.
  __init__.md and logic.md go in __init__.
  Scripts go in __init__/kilo_cs.
